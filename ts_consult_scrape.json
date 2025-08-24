@@ -1,0 +1,83 @@
+{
+  "company": "TS-CONSULT",
+  "description": "IT Quality Experts. Aide à développer, intégrer, tester, auditer et monitorer des applications performantes.",
+  "services": {
+    "Performance Applicative": [
+      "Tests de performance",
+      "Mobile Testing",
+      "Audit de Code",
+      "Cloud Testing",
+      "Monitoring",
+      "Tuning",
+      "Profiling"
+    ],
+    "Architecture Technique": [
+      "Cloud",
+      "Virtualisation",
+      "ESB",
+      "SOA",
+      "Stockage",
+      "Redondance",
+      "Data Center",
+      "Orchestration",
+      "TOGAF"
+    ],
+    "Nouvelles Technologies": [
+      "Java",
+      "J2EE",
+      "Scala",
+      "Play2",
+      "Spring",
+      "JS",
+      "AngularJS",
+      "Node.js",
+      "Meteor.js",
+      "Webservices",
+      "NoSQL",
+      "MEAN"
+    ],
+    "Data & Big Data": [
+      "Qualité de données",
+      "Big Data",
+      "Talend",
+      "Hadoop",
+      "Plateformes",
+      "Services",
+      "Analytics",
+      "Data Science"
+    ],
+    "Intégration Technique": [
+      "Agilité",
+      "DevOps",
+      "ITIL",
+      "Intégration technique",
+      "Tests de non-régression",
+      "Virtualisation",
+      "Automatisation"
+    ],
+    "Formation": [
+      "Formations ciblées",
+      "Tuning de Performance",
+      "Bonnes pratiques de développement",
+      "NoSQL"
+    ]
+  },
+  "clients": [
+    "Michelin",
+    "Carrefour",
+    "Vinci",
+    "Alstom",
+    "Mediametrie"
+  ],
+  "links": {
+    "Contact": "https://www.ts-consult.com/contacts.html",
+    "Clients": "https://www.ts-consult.com/Clients.html",
+    "Nous rejoindre": "https://www.ts-consult.com/nous-rejoindre.html",
+    "Condition d'utilisation": "https://www.ts-consult.com/condition-utilisation.html"
+  },
+  "social": {
+    "Facebook": "https://www.facebook.com/TS-Consult.fr",
+    "Twitter": "https://twitter.com/TS-ConsultFr",
+    "LinkedIn": "https://www.linkedin.com/"
+  }
+}
